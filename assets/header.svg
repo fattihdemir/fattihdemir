@@ -15,6 +15,6 @@
   <circle cx="960" cy="190" r="110" fill="#818cf8" fill-opacity="0.10"/>
   <rect x="64" y="152" width="120" height="4" rx="2" fill="url(#accent)"/>
   <text x="64" y="96" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="52" font-weight="700" fill="#f8fafc" letter-spacing="-0.5">Fatih Demir</text>
-  <text x="64" y="132" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="22" font-weight="400" fill="#bae6fd">Backend &amp; Systems Engineer  •  .NET  •  Rust  •  C</text>
-  <text x="64" y="182" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#94a3b8" letter-spacing="1.2">AUTONOMOUS AGENTS  |  LOCAL INFRASTRUCTURE  |  DESKTOP TOOLING</text>
+  <text x="64" y="132" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="22" font-weight="400" fill="#bae6fd">AI-Native Builder  •  System Architect  •  Multi-Agent Tooling</text>
+  <text x="64" y="182" font-family="Segoe UI, Ubuntu, -apple-system, sans-serif" font-size="14" font-weight="500" fill="#94a3b8" letter-spacing="1.2">AUTONOMOUS WORKFLOWS  |  LOCAL LLMs  |  END-TO-END SYSTEMS</text>
 </svg>
