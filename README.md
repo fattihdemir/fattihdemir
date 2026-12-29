@@ -16,9 +16,9 @@
 
 ## About Me
 
-I am a **Backend Software Developer** focused on creating performant, resilient, and highly customized system architectures. While specializing deeply in the **.NET & C#** ecosystem for core backend workflows, I build cross-platform desktop experiences and systems tooling using **Rust** and **Tauri**.
+I am an **AI-Native Software Builder & System Architect**. Traditional labels like *frontend* and *backend* are fading—I focus on **system design, architecture, orchestration, and shipping complete products** end-to-end by pairing strong engineering fundamentals with autonomous AI workflows.
 
-My engineering discipline revolves around writing decoupled, high-performance, and structural source code. I frequently look past standard web applications to engineer **autonomous automation environments**, customized toolsets, local data layers, and hardware-software interfaces.
+Rather than writing boilerplate by hand, I architect decoupled multi-agent environments, local LLM tooling, and custom developer workflows—moving seamlessly from desktop apps and APIs to low-level systems and hardware-software interfaces. My core foundation spans **.NET & C#**, **Rust & Tauri**, and **C**, applied wherever performance, reliability, and clean architecture matter most.
 
 ---
 
@@ -119,7 +119,7 @@ My engineering discipline revolves around writing decoupled, high-performance, a
 <div align="center">
   <img src="https://img.shields.io/badge/Public%20Repos-6-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
   <img src="https://img.shields.io/badge/Followers-5-1e293b?style=for-the-badge" alt="Followers" />
-  <img src="https://img.shields.io/badge/Primary%20Focus-.NET%20%7C%20Rust%20%7C%20C-0369a1?style=for-the-badge" alt="Primary Focus" />
+  <img src="https://img.shields.io/badge/Primary%20Focus-AI--Native%20%7C%20Systems%20%7C%20Agents-0369a1?style=for-the-badge" alt="Primary Focus" />
 </div>
 
 <!-- Footer -->
