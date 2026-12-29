@@ -1,6 +1,6 @@
 <!-- Header Banner -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=200&section=header&text=Fatih%20Demir&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=Backend%20%26%20Systems%20Engineer%20%7C%20.NET%20%E2%80%A2%20Rust%20%E2%80%A2%20C&descAlignY=60&descSize=20" width="100%" alt="Fatih Demir Banner" />
+  <img src="./assets/header.svg" width="100%" alt="Fatih Demir Banner" />
 </div>
 
 <div align="center">
@@ -105,5 +105,5 @@ My engineering discipline revolves around writing decoupled, high-performance, a
 
 <!-- Footer -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=90&section=footer" width="100%" alt="Footer" />
+  <img src="./assets/footer.svg" width="100%" alt="Footer" />
 </div>
