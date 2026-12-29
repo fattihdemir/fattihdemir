@@ -35,25 +35,43 @@ My engineering discipline revolves around writing decoupled, high-performance, a
 
 ## Featured Repositories
 
-<div align="center">
-  <a href="https://github.com/fattihdemir/LocalForge">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fattihdemir&repo=LocalForge&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="LocalForge" />
-  </a>
-  <a href="https://github.com/fattihdemir/DevPulse">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fattihdemir&repo=DevPulse&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="DevPulse" />
-  </a>
-  <br/>
-  <a href="https://github.com/fattihdemir/secure-file-encryption">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fattihdemir&repo=secure-file-encryption&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="secure-file-encryption" />
-  </a>
-  <a href="https://github.com/fattihdemir/c-text-search-engine">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fattihdemir&repo=c-text-search-engine&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="c-text-search-engine" />
-  </a>
-  <br/>
-  <a href="https://github.com/fattihdemir/DeBomb">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=fattihdemir&repo=DeBomb&theme=tokyonight&hide_border=true&bg_color=0f172a" alt="DeBomb" />
-  </a>
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fattihdemir/LocalForge"><b>⚡ LocalForge</b></a><br/>
+      <sub>Local infrastructure &amp; workspace tooling built with JavaScript.</sub><br/>
+      <sub>`JavaScript` &nbsp;•&nbsp; ⭐ 1</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fattihdemir/DevPulse"><b>📊 DevPulse</b></a><br/>
+      <sub>Developer productivity &amp; monitoring tool.</sub><br/>
+      <sub>`JavaScript`</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fattihdemir/secure-file-encryption"><b>🔐 secure-file-encryption</b></a><br/>
+      <sub>AES-based secure file encryption application.</sub><br/>
+      <sub>`C#` &nbsp;•&nbsp; `.NET`</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fattihdemir/c-text-search-engine"><b>🔎 c-text-search-engine</b></a><br/>
+      <sub>Simple text search engine in C that scans files, counts word occurrences, and reports line numbers.</sub><br/>
+      <sub>`C / C++`</sub>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fattihdemir/DeBomb"><b>🎮 DeBomb</b></a><br/>
+      <sub>Game development project featuring custom shaders.</sub><br/>
+      <sub>`ShaderLab` &nbsp;•&nbsp; `Unity`</sub>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/fattihdemir?tab=repositories"><b>📂 View All Repositories →</b></a><br/>
+      <sub>Explore all public projects and experiments on GitHub.</sub>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -96,11 +114,12 @@ My engineering discipline revolves around writing decoupled, high-performance, a
 
 ---
 
-## GitHub Stats
+## Profile Snapshot
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=fattihdemir&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0f172a" height="165" alt="Fatih's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=fattihdemir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0f172a" height="165" alt="Top Languages" />
+  <img src="https://img.shields.io/badge/Public%20Repos-6-0ea5e9?style=for-the-badge&logo=github&logoColor=white" alt="Public Repos" />
+  <img src="https://img.shields.io/badge/Followers-5-1e293b?style=for-the-badge" alt="Followers" />
+  <img src="https://img.shields.io/badge/Primary%20Focus-.NET%20%7C%20Rust%20%7C%20C-0369a1?style=for-the-badge" alt="Primary Focus" />
 </div>
 
 <!-- Footer -->
